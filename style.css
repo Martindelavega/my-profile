@@ -1,0 +1,131 @@
+CSS
+/* --- 1. Styles Généraux --- */
+
+body {
+    background-color: #437057;
+    color: #064232;
+    font-size: 20px;
+    font-family: "Ubuntu", Arial, sans-serif; /* Priorité à Ubuntu */
+    margin: 0;
+    padding: 0;
+}
+body {
+  background-color: #437057;
+  margin: 0;
+}
+
+h1 {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 100;
+    font-size: 60px; /* Corrigé : 60xp -> 60px */
+    color: #5A7863;
+}
+
+h1, h2, p {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+}
+
+a {
+	font-family: "Ubuntu";
+	    text-decoration: none;
+    color: #90AB8B;
+    transition: 0.3s; /* Transition fluide pour le hover */
+}
+
+a:hover {
+    color: #064232;
+    font-weight: bold;
+}
+
+
+
+.container {
+    width: 700px;
+    margin: 40px auto; 
+}
+
+.card-white {
+    background-color: white;
+    margin: 20px 0; 
+    padding: 40px;
+    box-shadow: 0 20px 35px rgba(50, 50, 93, 0.2);
+    border-radius: 10px;
+    text-align: center; 
+}
+
+/* --- 3. Images --- */
+
+.img-circle {
+    border-radius: 50%; 
+}
+
+.center-img {
+    display: block; 
+    width: 200px;   
+    height: 200px;
+    object-fit: cover; 
+    margin: 20px auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- 4. Media Queries (Adaptation Mobile) --- */
+
+/* Pour les tablettes (max 750px) */
+@media (max-width: 750px) {
+    .container {
+        width: 600px;
+    }
+}
+
+/* Pour les téléphones (max 500px) */
+@media (max-width: 500px) {
+    .container {
+        width: 90%; /* Prend 90% de l'écran sur mobile */
+    }
+    h1 {
+        font-size: 40px; /* On réduit un peu le titre sur mobile */
+    }
+}
+
+
+.btn-green{
+    background-color: #5A7863; 
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    text-decoration: none;     
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.list-inline {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
